@@ -6,6 +6,8 @@ import './styles/global.css';
 import './styles/homepage.css';
 import './styles/modules.css';
 import './pages/submit.css';
+import './pages/track.css';
+import './pages/login.css';
 
 const root = document.getElementById('root');
 
