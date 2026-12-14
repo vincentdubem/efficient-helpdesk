@@ -11,6 +11,7 @@ import type { Ticket, TicketFormValues } from './shared/tickets';
 import { SubmitPage } from './pages/SubmitPage';
 import { TrackPage } from './pages/TrackPage';
 import { LoginPage } from './pages/LoginPage';
+import { RegisterPage } from './pages/RegisterPage';
 
 /** In-memory preview state: no API calls and no browser storage of customer PII. */
 export default function App() {
@@ -48,6 +49,7 @@ export default function App() {
   if (route.name === 'submit') page = <SubmitPage onCreateTicket={createTicket} />;
   if (route.name === 'track') page = <TrackPage tickets={tickets} />;
   if (route.name === 'login') page = <LoginPage />;
+  if (route.name === 'register') page = <RegisterPage />;
   if (!page) page = <main id="main-content" className="eh-page"><div className="eh-container eh-stage-placeholder eh-panel"><span className="eh-eyebrow">UPCOMING DEVELOPMENT STAGE</span><h1>This screen is coming next</h1><p>Efficient Helpdesk is being built one page at a time. This stage contains only the pages listed in its README.</p><a className="eh-btn eh-btn--teal" href="#/home">Return to homepage</a></div></main>;
   if (isDashboard) return page;
   return <>

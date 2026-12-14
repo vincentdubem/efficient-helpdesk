@@ -8,6 +8,7 @@ import './styles/modules.css';
 import './pages/submit.css';
 import './pages/track.css';
 import './pages/login.css';
+import './pages/register.css';
 
 const root = document.getElementById('root');
 
